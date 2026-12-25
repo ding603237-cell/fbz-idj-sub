@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "短剧（idj1 订阅）",
-  "updatedAt": "2026-12-25T14:25:00Z",
+  "updatedAt": "2026-12-25T15:05:00Z",
   "packages": [
     {
       "id": "com.pojiaai.subvod",
@@ -66,6 +66,32 @@
       "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/shanekids.idjplugin",
       "downloadUrl": "https://my-name-is-alan.github.io/idj-plugins/packages/shanekids.idjplugin",
       "sha256": "455cdb9be63406a19ca85530ccd9c82b4774014b5db0847329dded8f6faa8f42",
+      "signature": ""
+    },
+    {
+      "id": "com.iduanju.hp.drama91",
+      "name": "91短剧",
+      "version": "1.0.0",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "AI短剧、漫剧与视频，支持推荐、分类、搜索和分集播放（来源 twobirdsfly/Hentai-Park）",
+      "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-drama91.idjplugin",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-drama91.idjplugin",
+      "downloadUrl": "https://my-name-is-alan.github.io/idj-plugins/packages/hp-drama91.idjplugin",
+      "sha256": "cdb6e6015671039cee175f114a95bb1842b10e513e6baac69fe43753a678e2b6",
+      "signature": ""
+    },
+    {
+      "id": "com.iduanju.huangguo",
+      "name": "黄果短剧",
+      "version": "1.1.7",
+      "type": "shortdrama",
+      "adult": true,
+      "description": "黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容（18+）",
+      "url": "https://my-name-is-alan.github.io/idj-plugins/packages/huangguo.idjplugin",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/huangguo.idjplugin",
+      "downloadUrl": "https://my-name-is-alan.github.io/idj-plugins/packages/huangguo.idjplugin",
+      "sha256": "a6d1552de46cdcd5da60f71e9233f775ed1aa780a45f92572769e42f71f8e2a0",
       "signature": ""
     }
   ]

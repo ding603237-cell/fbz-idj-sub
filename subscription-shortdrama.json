@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "name": "短剧（idj1 订阅）",
+  "updatedAt": "2026-12-25T14:25:00Z",
+  "packages": [
+    {
+      "id": "com.pojiaai.subvod",
+      "name": "SUB影视",
+      "version": "1.1.3",
+      "type": "shortdrama",
+      "adult": false,
+      "description": "短剧聚合站：首页、分类、搜索、详情、播放",
+      "url": "https://my-name-is-alan.github.io/idj-plugins/packages/subvod.idjplugin",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/subvod.idjplugin",
+      "downloadUrl": "https://my-name-is-alan.github.io/idj-plugins/packages/subvod.idjplugin",
+      "sha256": "d9f4d50d0ce82392475a7e0c545ed867284f368e16af8a4132ebf82f088f9aff",
+      "signature": ""
+    },
+    {
+      "id": "com.pojiaai.duanjutv",
+      "name": "短剧TV",
+      "version": "1.0.0",
+      "type": "shortdrama",
+      "adult": false,
+      "description": "短剧聚合站：分类/搜索/详情/播放",
+      "url": "https://my-name-is-alan.github.io/idj-plugins/packages/duanjutv.idjplugin",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/duanjutv.idjplugin",
+      "downloadUrl": "https://my-name-is-alan.github.io/idj-plugins/packages/duanjutv.idjplugin",
+      "sha256": "e27e0e6e2b7028eccbc4c7444d691aa73d3ae4a319834db1a3e7858e7959ac2a",
+      "signature": ""
+    },
+    {
+      "id": "com.pojiaai.duanjujui",
+      "name": "短剧剧",
+      "version": "1.0.0",
+      "type": "shortdrama",
+      "adult": false,
+      "description": "短剧聚合站：首页/分类/搜索/详情/播放",
+      "url": "https://my-name-is-alan.github.io/idj-plugins/packages/duanjujui.idjplugin",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/duanjujui.idjplugin",
+      "downloadUrl": "https://my-name-is-alan.github.io/idj-plugins/packages/duanjujui.idjplugin",
+      "sha256": "5e43ecef936ccaef40fcafa94b19a4971b9dfffc82e194f8e601bb78b5d05e92",
+      "signature": ""
+    },
+    {
+      "id": "com.iduanju.hongguo",
+      "name": "红果短剧",
+      "version": "2.0.24",
+      "type": "shortdrama",
+      "adult": false,
+      "description": "红果免费短剧完整版：全维度榜单与筛选、搜索与联想、剧星榜与演员主页、多季切换、官方弹幕、扫码登录与云端同步",
+      "url": "https://my-name-is-alan.github.io/idj-plugins/packages/hongguo.idjplugin",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/hongguo.idjplugin",
+      "downloadUrl": "https://my-name-is-alan.github.io/idj-plugins/packages/hongguo.idjplugin",
+      "sha256": "54753d57a9050fd6bb70cb5b1be2f24aa5f86a7467a5632228ef1b6179d2f6b2",
+      "signature": ""
+    },
+    {
+      "id": "com.iduanju.shanekids",
+      "name": "超短剧",
+      "version": "1.0.0",
+      "type": "shortdrama",
+      "adult": false,
+      "description": "超短剧 · 短剧聚合站：explore/标签/搜索/详情/播放。POST /api/play 取链，从分片反推公开 CDN 目录免鉴权播放。",
+      "url": "https://my-name-is-alan.github.io/idj-plugins/packages/shanekids.idjplugin",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/shanekids.idjplugin",
+      "downloadUrl": "https://my-name-is-alan.github.io/idj-plugins/packages/shanekids.idjplugin",
+      "sha256": "455cdb9be63406a19ca85530ccd9c82b4774014b5db0847329dded8f6faa8f42",
+      "signature": ""
+    }
+  ]
+}

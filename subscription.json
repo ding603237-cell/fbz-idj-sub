@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "name": "网易云音乐（idj1 单包订阅）",
+  "updatedAt": "2026-12-25T12:20:00Z",
+  "packages": [
+    {
+      "id": "com.iduanju.music.netease",
+      "name": "网易云音乐",
+      "version": "1.0.1",
+      "type": "music",
+      "adult": false,
+      "description": "网易云音乐外部插件：搜歌、官方榜单、推荐歌单、日推与私人 FM、歌手/专辑、歌词翻译、扫码/网页登录与云歌单同步",
+      "url": "https://my-name-is-alan.github.io/idj-plugins/packages/music-netease.idjplugin",
+      "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/music-netease.idjplugin",
+      "downloadUrl": "https://my-name-is-alan.github.io/idj-plugins/packages/music-netease.idjplugin",
+      "sha256": "625c53ff1029690a90033e6483da9f3d6339cd60a1b6851d378d848c42e488dd",
+      "signature": ""
+    }
+  ]
+}

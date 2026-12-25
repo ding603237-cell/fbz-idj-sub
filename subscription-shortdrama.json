@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "短剧（idj1 订阅）",
-  "updatedAt": "2026-12-25T15:05:00Z",
+  "updatedAt": "2026-12-25T15:12:00Z",
   "packages": [
     {
       "id": "com.pojiaai.subvod",
@@ -60,8 +60,8 @@
       "name": "超短剧",
       "version": "1.0.0",
       "type": "shortdrama",
-      "adult": false,
-      "description": "超短剧 · 短剧聚合站：explore/标签/搜索/详情/播放。POST /api/play 取链，从分片反推公开 CDN 目录免鉴权播放。",
+      "adult": true,
+      "description": "超短剧 · 短剧聚合站：explore/标签/搜索/详情/播放（含 18+ 内容）",
       "url": "https://my-name-is-alan.github.io/idj-plugins/packages/shanekids.idjplugin",
       "manifest": "https://my-name-is-alan.github.io/idj-plugins/packages/shanekids.idjplugin",
       "downloadUrl": "https://my-name-is-alan.github.io/idj-plugins/packages/shanekids.idjplugin",
